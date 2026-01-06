@@ -1,0 +1,21 @@
+# Core dependencies
+python-dotenv==1.0.0
+
+# Data manipulation
+pandas==2.2.0
+numpy==1.26.0
+faker==24.0.0
+
+# LLM Integration
+groq==0.13.0
+
+# Web scraping
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# Data validation
+pydantic==2.6.4
+
+# Utilities
+python-dateutil==2.8.2
+tqdm==4.66.2
